@@ -1,0 +1,26 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Database & Personal Backups
+*.db
+*.sqlite
+*.sqlite3
+*backup*.json
+
+# PyInstaller Build Artifacts
+build/
+dist/
+*.spec
+
+# IDE & OS Files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
